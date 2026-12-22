@@ -12,11 +12,13 @@ function RoleEntry({ title, dates, details }: Role) {
           {start} to <span className={end === "Present" ? "text-accent" : undefined}>{end}</span>
         </p>
       </div>
-      <div className="mt-4 space-y-4 text-pretty md:mt-5 md:space-y-5">
-        {details.map((detail) => (
-          <p key={detail}>{detail}</p>
-        ))}
-      </div>
+      {details.length > 0 && (
+        <div className="mt-4 space-y-4 text-pretty md:mt-5 md:space-y-5">
+          {details.map((detail) => (
+            <p key={detail}>{detail}</p>
+          ))}
+        </div>
+      )}
     </>
   );
 }

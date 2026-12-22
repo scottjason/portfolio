@@ -21,32 +21,46 @@ export const jobs: Job[] = [
     url: "https://www.gap.com",
     roles: [
       {
-        title: "Staff Software Engineer, Technical Lead",
-        dates: "January 2022 to Present",
-        details: [
-          "Technical Lead of a team of ~20 Software Engineers working in squads on parallel efforts.",
-          "I work with Engineering, Architecture, Infosec, Product and Design teams and help map the scope of projects and break down tasks to simplify large epics.",
-          "I interview and mentor developers and help lay out the foundation for large features. I also perform code reviews as well as handle and teach release management.",
-          "I help lead the development for Gap’s new authentication-related features and work within the critical buy path.",
-        ],
+        title: "Senior Staff Software Engineer",
+        dates: "April 2025 to Present",
+        details: [],
       },
       {
-        title: "Staff Software Engineer",
-        dates: "October 2021 to January 2022",
+        title: "Staff Software Engineer, Technical Lead",
+        dates: "June 2021 to March 2025",
         details: [
-          "Help lead large company initiatives with technical planning, sizing, architecture, scalable design patterns, testing and implementation.",
+          "Technical Lead of a team of ~20 Software Engineers working in squads on parallel efforts, including Gap’s authentication features and the critical buy path. I worked with Engineering, Architecture, Infosec, Product and Design to scope projects and break large epics into smaller tasks.",
+          "Spent six months on Gap’s Core team, helping architect a new foundation for future product teams to build on.",
+          "After that, led the full rebuild of an 18-route, authentication-driven app with Next.js, React Server Components and Tailwind. Load time dropped by about 70% across routes, and layout shift by about 90%.",
+          "Added logging across the REST and GraphQL layers in line with PCI 4.0, which also made problems quicker to spot. With guidance from a Principal Engineer, moved the domain’s Node server from Jenkins to GitHub Actions and from PCF to AKS, using NGINX for a canary rollout.",
+          "Built proofs of concept with new technologies and demoed them to the engineering organization and executive leadership, trade-offs included. I also interviewed and mentored developers, reviewed code, and handled and taught release management.",
         ],
       },
       {
         title: "Senior Software Engineer",
-        dates: "February 2019 to October 2021",
+        dates: "February 2019 to June 2021",
         details: [
-          "Helping the effort in Gap’s transition to micro frontends built with React, Redux and Node as well as a new, more polished UI/UX. I work on the architecture of both React and Node as well as build features and perform code reviews. I also build Jenkins pipelines and work with Azure.",
-          "Write unit, integration and end to end tests that run in a Jenkins CI/CD pipeline and coordinate with multiple teams as well as help drive the effort in managing tasks and completing sprints in an Agile environment.",
+          "Helped move Gap to micro frontends built with React, Redux and Node, along with a new, more polished UI/UX. I worked on the architecture of both React and Node, built features and reviewed code.",
+          "Led the full rebuild of one of Gap’s largest apps, which made it possible to migrate the Loyalty and Rewards program.",
+          "Built Jenkins pipelines, worked with Azure and wrote the unit, integration and end to end tests that ran in CI. I also coordinated with multiple teams and helped manage tasks and complete sprints.",
         ],
       },
     ],
-    stack: ["React", "Redux", "Node", "TestCafe", "Playwright", "TypeScript", "Jenkins", "Azure"],
+    stack: [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Node",
+      "Go",
+      "GraphQL",
+      "Redux",
+      "Tailwind",
+      "Playwright",
+      "TestCafe",
+      "GitHub Actions",
+      "Jenkins",
+      "Azure",
+    ],
   },
   {
     company: "throtl - freelance",
@@ -54,7 +68,7 @@ export const jobs: Job[] = [
     url: "https://www.throtl.com",
     roles: [
       {
-        title: "Senior Frontend Engineer",
+        title: "Senior Software Engineer",
         dates: "November 2018 to February 2019",
         details: [
           "Collaborated with some very talented designers to revamp from the ground up the UI / UX / JS architecture. The first project’s goal was to help give the brand a more polished presence to enable more user sign-ups.",
@@ -70,10 +84,10 @@ export const jobs: Job[] = [
     url: "https://www.instacart.com",
     roles: [
       {
-        title: "Full-Stack Engineer, Frontend Focus",
+        title: "Full-Stack Software Engineer",
         dates: "April 2017 to October 2018",
         details: [
-          "Built and maintained various features including an autocomplete system for personalized search results, the low stock experience as well as the replacements flow.",
+          "Software Engineer on the Search & Discovery team. Built and maintained various features including an autocomplete system for personalized search results, the low stock experience as well as the replacements flow.",
           "Rebuilt from the ground-up the existing autocomplete implementation which was using a third-party static JavaScript library to generate suggestions to one where the suggestions are specific to the user and their prior behavior.",
           "Helped build and manage the low stock experience, an important part of the shopping experience for the end-user.",
           "Led and wrote the API development for Instacart’s replacements flow which serves all platforms (iOS, Android, web) as well as built the frontend for web & mobile web for this feature. Created test documentation for the various developers and was responsible for making sure everyone had what they needed to ensure each milestone was met, the project was completed on time and worked as expected.",
@@ -88,7 +102,7 @@ export const jobs: Job[] = [
     tagline: "Enables learners to book 1-1 video sessions with teachers.",
     roles: [
       {
-        title: "Senior Frontend Engineer",
+        title: "Senior Software Engineer",
         dates: "July 2016 to April 2017",
         details: [
           "Worked with a talented designer to rebuild Savvy’s frontend UI/UX for a presence more in line with the domain and built countless marketing pages targeted at new user signups.",
@@ -104,7 +118,7 @@ export const jobs: Job[] = [
     tagline: "Bringing tech to retail.",
     roles: [
       {
-        title: "Full-Stack Engineer, Frontend Focus",
+        title: "Full-Stack Software Engineer",
         dates: "October 2015 to July 2016",
         details: [
           "Built the iPad app (iOS web view) used by retail associates at Polo Ralph Lauren (NYC & Dallas). The iPad app was built with Node and Angular (v1) and was used by the retail associates to be aware of requests originating from the mirrors in the dressing rooms: requests made by customers trying on clothes in the fitting room.",
