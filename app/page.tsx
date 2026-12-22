@@ -26,7 +26,7 @@ export default function Home() {
       <hr className="my-6 w-4/5 max-w-[34rem] animate-draw border-line-strong md:my-7" />
 
       <p className="max-w-[21em] animate-rise text-balance text-xl leading-snug [animation-delay:250ms] md:text-3xl md:leading-snug lg:text-4xl lg:leading-snug">
-        an ai native <span className="text-accent">senior staff</span> software engineer
+        an ai native senior staff software engineer
       </p>
 
       <p className="mt-6 animate-rise text-balance text-[clamp(0.6875rem,3.1vw,0.875rem)] leading-relaxed tracking-[0.06em] text-white/90 [animation-delay:400ms] md:text-base md:tracking-[0.18em]">
