@@ -53,12 +53,9 @@ export default function About() {
           backend didn’t change much once it was set up.
         </p>
         <p>
-          A few years later I left the music industry and continued my other{" "}
-          <TextLink href="https://hackernoon.com/understanding-functional-programming-with-javascript-41eb3fa8c2a">
-            passion for software
-          </TextLink>
-          . I moved to San Francisco, attended a bootcamp and eventually got my first job as a
-          Software Engineer.
+          A few years later I left the music industry and continued my other passion, software. I
+          moved to San Francisco, attended a bootcamp and eventually got my first job as a Software
+          Engineer.
         </p>
       </section>
 
