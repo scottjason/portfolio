@@ -1,4 +1,4 @@
-# Scott Jason
+# Scott Jason Portfolio
 
 ![Scott Jason, an AI native senior staff software engineer](app/opengraph-image.jpg)
 
