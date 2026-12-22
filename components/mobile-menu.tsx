@@ -15,8 +15,16 @@ export function MobileMenu() {
       setOpen(false);
       buttonRef.current?.focus();
     };
+    // Tailwind's `md` breakpoint: the menu is hidden above it, so don't leave it open.
+    const desktop = window.matchMedia("(min-width: 48rem)");
+    const onBreakpoint = () => setOpen(false);
+
     window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
+    desktop.addEventListener("change", onBreakpoint);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      desktop.removeEventListener("change", onBreakpoint);
+    };
   }, [open]);
 
   const bar =
