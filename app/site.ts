@@ -1,5 +1,4 @@
-export const resumeUrl =
-  "https://sj-portfolio.s3.us-west-1.amazonaws.com/scott-jason-resume-2023.pdf";
+export const resumeUrl = "/scott-jason-resume.pdf";
 
 export const emailUrl = `mailto:scottleejason@gmail.com?subject=${encodeURIComponent(
   "Hi Scott, reaching out from your portfolio site",
