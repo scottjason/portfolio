@@ -50,9 +50,15 @@ export default function Home() {
         an ai native senior staff software engineer
       </p>
 
-      <p className="mt-6 animate-rise text-balance text-[clamp(0.6875rem,3.1vw,0.875rem)] leading-relaxed tracking-[0.06em] text-white/90 [animation-delay:400ms] md:text-base md:tracking-[0.18em]">
-        product <span className="text-accent">/</span> harness engineering{" "}
-        <span className="text-accent">/</span> loop engineering
+      {/* Two lines on phones. From `md` up it is one line, joined by the middle slash. */}
+      <p className="mt-6 animate-rise text-[clamp(0.6875rem,3.1vw,0.875rem)] leading-relaxed tracking-[0.06em] text-white/90 [animation-delay:400ms] md:text-base md:tracking-[0.18em]">
+        <span className="block md:inline">
+          product <span className="text-accent">/</span> security
+        </span>{" "}
+        <span className="hidden text-accent md:inline">/</span>{" "}
+        <span className="block md:inline">
+          harness engineering <span className="text-accent">/</span> loop engineering
+        </span>
       </p>
 
       <a

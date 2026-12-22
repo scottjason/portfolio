@@ -2,31 +2,31 @@
 @page{size:Letter;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--ink:#1c2127;--soft:#59626d;--blue:#1d66c9;--line:#cfd5dc}
-body{width:8.5in;padding:.45in .62in .3in;font:400 9.35pt/1.4 Lato,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact}
+body{width:8.5in;padding:.4in .62in .26in;font:400 9.35pt/1.385 Lato,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact}
 a{color:inherit;text-decoration:none}
 i{font-style:normal;color:var(--blue);margin:0 .45em}
 header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:.75pt solid var(--line);padding-bottom:9pt}
 h1{font-size:31pt;font-weight:300;line-height:1;letter-spacing:.01em}
 .sub{margin-top:7pt;font-size:11.5pt}
 .contact{text-align:right;line-height:1.55;font-size:9pt}
-h2{font-size:11.5pt;font-weight:400;letter-spacing:.04em;color:var(--blue);margin:10pt 0 4.5pt}
+h2{font-size:11.5pt;font-weight:400;letter-spacing:.04em;color:var(--blue);margin:9pt 0 4pt}
 .skills{display:grid;grid-template-columns:max-content 1fr;column-gap:14pt;row-gap:1.5pt}
 .skills dt{color:var(--soft)}
-.job{border-top:.75pt solid var(--line);padding:5pt 0}
+.job{border-top:.75pt solid var(--line);padding:4.25pt 0}
 .row{display:flex;justify-content:space-between;align-items:baseline}
 .co{font-weight:700;font-size:10.25pt}.title{font-size:10pt}
 .dates{color:var(--soft);font-size:9pt}
-.role+.role{margin-top:5.5pt}
-ul{list-style:none;margin-top:2pt}
+.role+.role{margin-top:5pt}
+ul{list-style:none;margin-top:1.5pt}
 li{padding-left:10pt;text-indent:-10pt}li:before{content:"";display:inline-block;width:2.6pt;height:2.6pt;border-radius:50%;background:var(--blue);margin:0 6.4pt .19em 1pt}
 .edu{border-top:.75pt solid var(--line);padding-top:6pt}
 </style></head><body>
 <header><div><h1>scott jason</h1><p class="sub">ai native senior staff software engineer</p></div>
 <div class="contact"><div>san francisco<i>/</i>remote</div><div><a href="mailto:scottleejason@gmail.com">scottleejason@gmail.com</a><i>/</i><a href="https://scottleejason.com">scottleejason.com</a></div><div><a href="https://github.com/scottjason">github.com/scottjason</a><i>/</i><a href="https://www.linkedin.com/in/scottleejason">linkedin.com/in/scottleejason</a></div></div></header>
-<h2>skills</h2><dl class="skills"><dt>AI</dt><dd>Harness Engineering, Loop Engineering, Claude, Codex</dd><dt>Frontend</dt><dd>React, Next.js, TypeScript, JavaScript, Redux, Tailwind</dd><dt>Backend</dt><dd>Node, NestJS, Express, GraphQL, Go, Python, Ruby on Rails, PostgreSQL, MongoDB, Redis</dd><dt>Infrastructure</dt><dd>Docker, AKS, Azure, GCP, AWS, GitHub Actions, Jenkins, New Relic</dd><dt>Testing</dt><dd>Playwright, TestCafe, unit, integration and end-to-end testing</dd></dl>
+<h2>skills</h2><dl class="skills"><dt>AI</dt><dd>Harness Engineering, Loop Engineering, Claude, Codex</dd><dt>Security</dt><dd>Application security, authentication, PCI DSS 4.0, agent permissions and checks</dd><dt>Frontend</dt><dd>React, Next.js, TypeScript, JavaScript, Redux, Tailwind</dd><dt>Backend</dt><dd>Node, NestJS, Express, GraphQL, Go, Python, Ruby on Rails, PostgreSQL, MongoDB, Redis</dd><dt>Infrastructure</dt><dd>Docker, AKS, Azure, GCP, AWS, GitHub Actions, Jenkins, New Relic</dd><dt>Testing</dt><dd>Playwright, TestCafe, unit, integration and end-to-end testing</dd></dl>
 <h2>experience</h2>
 <section class="job">
-<div class="role"><div class="row"><div><span class="co">Gap Inc.</span><i>/</i><span class="title">Senior Staff Software Engineer</span></div><div class="dates">April 2025 to Present</div></div><ul><li>Primary author of Gap’s in-house agentic harness, built from the ground up and designed to work across departments.</li><li>Work on both the harness (context, tools, permissions, checks) and the loops (plan, change, test, repeat until it passes).</li><li>Train engineers in the latest agentic engineering practices.</li><li>Oversee a large domain that covers authentication and the critical buy path.</li></ul></div>
+<div class="role"><div class="row"><div><span class="co">Gap Inc.</span><i>/</i><span class="title">Senior Staff Software Engineer</span></div><div class="dates">April 2025 to Present</div></div><ul><li>Primary author of Gap’s in-house agentic harness, built from the ground up and designed to work across departments.</li><li>Work on both the harness (context, tools, permissions, checks) and the loops (plan, change, test, repeat until it passes).</li><li>Train engineers in the latest agentic engineering practices.</li><li>Heavily security oriented: bridge the gap between security initiatives and product development.</li><li>Oversee a large domain that covers authentication and the critical buy path.</li></ul></div>
 <div class="role"><div class="row"><div><span class="title">Staff Software Engineer, Technical Lead</span></div><div class="dates">June 2021 to March 2025</div></div><ul><li>Technical lead for about 20 engineers working in squads, including on Gap’s authentication features and the critical buy path.</li><li>Led the full rebuild of an 18-route, authentication-driven app with Next.js, React Server Components and Tailwind. Load time dropped by about 70% and layout shift by about 90%.</li><li>Spent six months on Gap’s Core team, helping architect a new foundation for future product teams to build on.</li><li>Added logging across the REST and GraphQL layers in line with PCI 4.0. With guidance from a Principal Engineer, moved our Node server from Jenkins to GitHub Actions and from PCF to AKS.</li><li>Demoed proofs of concept to engineering and executive leadership, and interviewed and mentored developers.</li></ul></div>
 <div class="role"><div class="row"><div><span class="title">Senior Software Engineer</span></div><div class="dates">February 2019 to June 2021</div></div><ul><li>Led the full rebuild of one of Gap’s largest apps, which made it possible to migrate the Loyalty and Rewards program.</li><li>Helped move Gap to micro frontends built with React, Redux and Node, and worked on the architecture of both sides.</li><li>Built Jenkins pipelines and wrote the unit, integration and end-to-end tests that ran in them.</li></ul></div>
 </section>

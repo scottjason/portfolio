@@ -27,10 +27,12 @@ export const jobs: Job[] = [
           "I’m the primary author of Gap’s in-house agentic harness, built from the ground up and designed to work across departments.",
           "I work on both the harness engineering (context, tools, permissions and checks) and the loop engineering, where agents plan, make a change, test it and go again until it passes.",
           "I also train engineers in the latest agentic engineering practices, and oversee a large domain that covers authentication and the critical buy path.",
+          "Security is a big part of the role. I bridge security initiatives and product development.",
         ],
         stack: [
           "Harness Engineering",
           "Loop Engineering",
+          "Application Security",
           "Claude",
           "Codex",
           "TypeScript",

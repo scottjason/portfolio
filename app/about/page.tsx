@@ -73,6 +73,10 @@ export default function About() {
           I train other engineers in agentic engineering.
         </p>
         <p>
+          Security is a big part of how I work. I’m often the bridge between security initiatives
+          and product development.
+        </p>
+        <p>
           As for music, I still release the occasional song and perform one or two shows a year for{" "}
           <TextLink href="https://angelsonthemoon.org">charitable</TextLink> causes.
         </p>

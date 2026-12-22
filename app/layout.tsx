@@ -12,9 +12,12 @@ const lato = Lato({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: "Scott Jason", template: "%s / Scott Jason" },
+  title: {
+    default: "Scott Jason / Senior Staff Software Engineer",
+    template: "%s / Scott Jason",
+  },
   description:
-    "Scott Jason is an AI native senior staff software engineer working across product, harness engineering and loop engineering.",
+    "Scott Jason is an AI native senior staff software engineer working across product, security, harness engineering and loop engineering.",
 };
 
 export const viewport: Viewport = {
