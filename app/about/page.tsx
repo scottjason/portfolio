@@ -23,7 +23,7 @@ export default function About() {
           software and aesthetics.
         </p>
         <p>
-          I built and deployed my first website in 1999. I had started a{" "}
+          I built and deployed my first website in 2001. I had started a{" "}
           <TextLink href="https://en.wikipedia.org/wiki/Thriving_Ivory">band</TextLink> in college
           and needed to develop an online presence.
         </p>
