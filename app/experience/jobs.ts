@@ -24,10 +24,14 @@ export const jobs: Job[] = [
         title: "Senior Staff Software Engineer",
         dates: "April 2025 to Present",
         details: [
-          "I lead large projects across the company. I work AI native, with Claude and Codex, and build the harness and loops around them.",
+          "I’m the primary author of Gap’s in-house agentic harness, built from the ground up and designed to work across departments.",
+          "The harness engineering is everything an agent needs to do real work: context, tools, permissions and checks. The loop engineering is how it gets there: plan, make the change, test it, and go again until it passes.",
+          "I train engineers in the latest agentic engineering practices.",
+          "I also oversee a large domain that covers authentication and the critical buy path.",
         ],
         stack: [
           "Harness Engineering",
+          "Loop Engineering",
           "Claude",
           "Codex",
           "TypeScript",
