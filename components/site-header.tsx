@@ -10,7 +10,9 @@ export function SiteHeader() {
       <div className="flex items-center justify-between border-b border-line px-5 py-4 md:hidden">
         <Link href="/" className="uppercase leading-none">
           <span className="block text-xl tracking-[0.3em] text-accent">scott jason</span>
-          <span className="mt-1.5 block text-[0.6875rem] tracking-[0.3em]">product engineer</span>
+          <span className="mt-1.5 block text-[0.6875rem] tracking-[0.27em]">
+            senior staff engineer
+          </span>
         </Link>
         <MobileMenu />
       </div>

@@ -12,7 +12,7 @@ const lato = Lato({
 export const metadata: Metadata = {
   title: { default: "Scott Jason", template: "%s / Scott Jason" },
   description:
-    "Scott Jason is an AI native product engineer who builds the product and the harness behind it.",
+    "Scott Jason is an AI native senior staff software engineer working across product, harness engineering and loop engineering.",
 };
 
 export const viewport: Viewport = {

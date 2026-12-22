@@ -5,7 +5,7 @@ import { TextLink } from "@/components/text-link";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Scott Jason is a design-oriented, AI native product engineer with a creative background rooted in music, software and aesthetics.",
+    "Scott Jason is a design-oriented, AI native senior staff software engineer with a creative background rooted in music, software and aesthetics.",
 };
 
 const section = "animate-rise space-y-5 text-pretty md:space-y-6";
@@ -15,8 +15,8 @@ export default function About() {
     <PageShell title="a few words about me">
       <section className={`${section} mt-8 md:mt-10 [animation-delay:120ms]`}>
         <p>
-          I’m a design-oriented, AI native product engineer who builds the product and the harness
-          behind it.
+          I’m a design-oriented, AI native Senior Staff Software Engineer who builds the product and
+          the harness behind it.
         </p>
         <p className="text-balance text-2xl leading-snug text-mist md:text-[1.75rem] md:leading-snug">
           I have somewhat of an unusual background; a very creative background rooted in music,
