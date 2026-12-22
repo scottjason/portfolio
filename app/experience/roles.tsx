@@ -9,7 +9,12 @@ function RoleEntry({ title, dates, details, stack }: Role) {
       <div className="flex flex-col gap-x-6 md:flex-row md:items-baseline md:justify-between">
         <h3 className="uppercase tracking-[0.1em] text-mist">{title}</h3>
         <p className="shrink-0 text-sm tracking-wide text-white/75 md:text-base">
-          {start} to <span className={end === "Present" ? "text-accent" : undefined}>{end}</span>
+          {start} to{" "}
+          {end === "Present" ? (
+            <span className="ml-0.5 rounded bg-mist/20 px-2 py-0.5 text-white/90">{end}</span>
+          ) : (
+            end
+          )}
         </p>
       </div>
       {details.length > 0 && (
