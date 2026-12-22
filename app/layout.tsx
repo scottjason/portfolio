@@ -10,6 +10,7 @@ const lato = Lato({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://scottleejason.com"),
   title: { default: "Scott Jason", template: "%s / Scott Jason" },
   description:
     "Scott Jason is an AI native senior staff software engineer working across product, harness engineering and loop engineering.",

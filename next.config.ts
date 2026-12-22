@@ -70,7 +70,14 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   poweredByHeader: false,
-  headers: async () => [{ source: "/:path*", headers: securityHeaders }],
+  headers: async () => [
+    { source: "/:path*", headers: securityHeaders },
+    // Link previews are shown on other sites, so this image may load from anywhere.
+    {
+      source: "/opengraph-image.jpg",
+      headers: [{ key: "Cross-Origin-Resource-Policy", value: "cross-origin" }],
+    },
+  ],
   turbopack: {
     rules: {
       "*.css": {
