@@ -137,9 +137,9 @@ export const jobs: Job[] = [
         title: "Senior Software Engineer",
         dates: "July 2016 to April 2017",
         details: [
-          "Worked with a talented designer to rebuild Savvy’s frontend UI/UX for a presence more in line with the domain and built countless marketing pages targeted at new user signups.",
-          "Led Savvy’s frontend efforts, refactored state management patterns in the app and built the analytics platform along with various other aspects of the WebRTC-based app.",
-          "Led the effort to integrate webpack and frontend testing using mocha and chai.",
+          "Led Savvy’s frontend. Worked with a designer and a product person to rebuild it, and built the marketing pages aimed at new sign-ups.",
+          "Built the analytics platform and other parts of the WebRTC video app, and refactored how it managed state.",
+          "Brought in webpack and set up frontend testing with mocha and chai.",
         ],
         stack: ["React", "Redux", "Ruby on Rails", "Webpack", "OpenTok", "AWS"],
       },
