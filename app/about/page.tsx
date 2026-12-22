@@ -68,8 +68,8 @@ export default function About() {
           Savvy, and the iPad app behind the smart mirrors in Polo Ralph Lauren’s fitting rooms.
         </p>
         <p>
-          These days I work AI native, with Claude and Codex, and I build the harness and loops
-          around them.
+          These days I work AI native. I’m the primary author of Gap’s in-house agentic harness, and
+          I train other engineers in agentic engineering.
         </p>
         <p>
           As for music, I still release the occasional song and perform one or two shows a year for{" "}
