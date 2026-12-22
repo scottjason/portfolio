@@ -60,7 +60,7 @@ export function MobileMenu() {
               <NavLink
                 href={href}
                 onClick={() => setOpen(false)}
-                className="block py-6 pl-[0.8em] text-center text-xl uppercase tracking-[0.8em] transition-colors hover:text-accent focus-visible:text-accent active:text-accent"
+                className="block py-6 pl-[0.8em] text-center text-xl uppercase tracking-[0.8em] transition-colors hover:text-accent focus-visible:text-accent active:text-accent aria-[current=page]:text-accent"
               >
                 {label}
               </NavLink>

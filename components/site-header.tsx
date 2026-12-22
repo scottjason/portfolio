@@ -36,7 +36,10 @@ export function SiteHeader() {
                     </li>
                   )}
                   <li>
-                    <NavLink href={href} className="transition-colors hover:text-accent">
+                    <NavLink
+                      href={href}
+                      className="transition-colors hover:text-accent aria-[current=page]:text-accent"
+                    >
                       {label}
                     </NavLink>
                   </li>

@@ -10,7 +10,7 @@ const lato = Lato({
 });
 
 export const metadata: Metadata = {
-  title: "Scott Jason",
+  title: { default: "Scott Jason", template: "%s / Scott Jason" },
   description:
     "Scott Jason is an AI native product engineer who builds the product and the harness behind it.",
 };
