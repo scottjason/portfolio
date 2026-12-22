@@ -2,6 +2,7 @@ export type Role = {
   title: string;
   dates: string;
   details: string[];
+  stack: string[];
 };
 
 export type Job = {
@@ -11,7 +12,6 @@ export type Job = {
   url?: string;
   /** Newest first. */
   roles: Role[];
-  stack: string[];
 };
 
 export const jobs: Job[] = [
@@ -24,6 +24,26 @@ export const jobs: Job[] = [
         title: "Senior Staff Software Engineer",
         dates: "April 2025 to Present",
         details: [],
+        stack: [
+          "Harness Engineering",
+          "Claude",
+          "Codex",
+          "TypeScript",
+          "JavaScript",
+          "React",
+          "Next.js",
+          "Node",
+          "NestJS",
+          "Express",
+          "GraphQL",
+          "Go",
+          "Python",
+          "Docker",
+          "AKS",
+          "GCP",
+          "GitHub Actions",
+          "New Relic",
+        ],
       },
       {
         title: "Staff Software Engineer, Technical Lead",
@@ -35,6 +55,23 @@ export const jobs: Job[] = [
           "Added logging across the REST and GraphQL layers in line with PCI 4.0, which also made problems quicker to spot. With guidance from a Principal Engineer, moved the domain’s Node server from Jenkins to GitHub Actions and from PCF to AKS, using NGINX for a canary rollout.",
           "Built proofs of concept with new technologies and demoed them to the engineering organization and executive leadership, trade-offs included. I also interviewed and mentored developers, reviewed code, and handled and taught release management.",
         ],
+        stack: [
+          "TypeScript",
+          "JavaScript",
+          "React",
+          "Next.js",
+          "Redux",
+          "Tailwind",
+          "Node",
+          "Express",
+          "GraphQL",
+          "Webpack",
+          "Playwright",
+          "TestCafe",
+          "Jenkins",
+          "GitHub Actions",
+          "AKS",
+        ],
       },
       {
         title: "Senior Software Engineer",
@@ -44,22 +81,19 @@ export const jobs: Job[] = [
           "Led the full rebuild of one of Gap’s largest apps, which made it possible to migrate the Loyalty and Rewards program.",
           "Built Jenkins pipelines, worked with Azure and wrote the unit, integration and end to end tests that ran in CI. I also coordinated with multiple teams and helped manage tasks and complete sprints.",
         ],
+        stack: [
+          "JavaScript",
+          "React",
+          "Redux",
+          "Node",
+          "Express",
+          "GraphQL",
+          "Webpack",
+          "Jenkins",
+          "PCF",
+          "Azure",
+        ],
       },
-    ],
-    stack: [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "Node",
-      "Go",
-      "GraphQL",
-      "Redux",
-      "Tailwind",
-      "Playwright",
-      "TestCafe",
-      "GitHub Actions",
-      "Jenkins",
-      "Azure",
     ],
   },
   {
@@ -74,9 +108,9 @@ export const jobs: Job[] = [
           "Collaborated with some very talented designers to revamp from the ground up the UI / UX / JS architecture. The first project’s goal was to help give the brand a more polished presence to enable more user sign-ups.",
           "The company has since seen a 650% jump in customer growth.",
         ],
+        stack: ["Ruby on Rails", "Angular"],
       },
     ],
-    stack: ["Ruby on Rails", "Angular"],
   },
   {
     company: "Instacart",
@@ -93,9 +127,9 @@ export const jobs: Job[] = [
           "Led and wrote the API development for Instacart’s replacements flow which serves all platforms (iOS, Android, web) as well as built the frontend for web & mobile web for this feature. Created test documentation for the various developers and was responsible for making sure everyone had what they needed to ensure each milestone was met, the project was completed on time and worked as expected.",
           "Balanced sprints and backlog tasks and successfully planned for and implemented features to meet quarterly goals while leading the coordination of group efforts when multiple teams were involved.",
         ],
+        stack: ["React", "Redux", "Ruby on Rails", "Redis", "Elasticsearch"],
       },
     ],
-    stack: ["React", "Redux", "Ruby on Rails", "Redis", "Elasticsearch"],
   },
   {
     company: "Savvy",
@@ -109,9 +143,9 @@ export const jobs: Job[] = [
           "Led Savvy’s frontend efforts, refactored state management patterns in the app and built the analytics platform along with various other aspects of the WebRTC-based app.",
           "Led the effort to integrate webpack and frontend testing using mocha and chai.",
         ],
+        stack: ["React", "Redux", "Ruby on Rails", "Webpack", "OpenTok", "AWS"],
       },
     ],
-    stack: ["React", "Redux", "Ruby on Rails", "Webpack", "OpenTok", "AWS"],
   },
   {
     company: "Oak Labs, Inc.",
@@ -125,9 +159,9 @@ export const jobs: Job[] = [
           "Built the mirror event log import using AWS Redshift, AWS Lambda, AWS Firehose and Node.js. This mirror t-log data was collected, stored and then used to serve a real-time analytics dashboard built with Angular and Highcharts.",
           "Built and maintained Oak’s website and wrote Oak’s Frontend tests for interview candidates.",
         ],
+        stack: ["React", "Redux", "Angular", "Node", "Express", "Electron", "Mongo", "Redis", "AWS"],
       },
     ],
-    stack: ["React", "Redux", "Angular", "Node", "Express", "Electron", "Mongo", "Redis", "AWS"],
   },
   {
     company: "Stanza",
@@ -142,8 +176,8 @@ export const jobs: Job[] = [
           "Built Stanza’s analytics dashboard and data visualizations with Highcharts along with an automated calendar-based mailer to enable clients to send custom, recurring email templates with their upcoming events.",
           "Built internal tools for the business development team to help streamline the sales process as well as the referral program at the time of Stanza’s Button 2.0 launch. Helped contribute to the documentation of and overall frontend architecture of Stanza’s codebase.",
         ],
+        stack: ["Angular", "Node", "Express", "Mongo", "Redis"],
       },
     ],
-    stack: ["Angular", "Node", "Express", "Mongo", "Redis"],
   },
 ];

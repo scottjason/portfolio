@@ -1,7 +1,7 @@
 import { Fragment } from "react";
 import type { Role } from "./jobs";
 
-function RoleEntry({ title, dates, details }: Role) {
+function RoleEntry({ title, dates, details, stack }: Role) {
   const [start, end] = dates.split(" to ");
 
   return (
@@ -19,6 +19,21 @@ function RoleEntry({ title, dates, details }: Role) {
           ))}
         </div>
       )}
+      <ul
+        aria-label="Tech stack"
+        className={`${details.length > 0 ? "mt-6" : "mt-4"} flex flex-wrap gap-x-2.5 gap-y-1 text-sm tracking-wide text-mist md:text-base`}
+      >
+        {stack.map((tech, i) => (
+          <li key={tech}>
+            {tech}
+            {i < stack.length - 1 && (
+              <span aria-hidden="true" className="ml-2.5 text-accent">
+                /
+              </span>
+            )}
+          </li>
+        ))}
+      </ul>
     </>
   );
 }

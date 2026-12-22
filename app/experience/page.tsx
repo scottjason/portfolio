@@ -13,7 +13,7 @@ export default function Experience() {
   return (
     <PageShell title="professional experience">
       <div className="animate-rise [animation-delay:120ms]">
-        {jobs.map(({ company, tagline, url, roles, stack }) => (
+        {jobs.map(({ company, tagline, url, roles }) => (
           <section
             key={company}
             className="border-b border-line-strong py-10 last:border-b-0 last:pb-0 md:py-14"
@@ -29,22 +29,6 @@ export default function Experience() {
             </div>
 
             <Roles roles={roles} />
-
-            <ul
-              aria-label="Tech stack"
-              className="mt-8 flex flex-wrap gap-x-2.5 gap-y-1 text-sm tracking-wide text-mist md:text-base"
-            >
-              {stack.map((tech, i) => (
-                <li key={tech}>
-                  {tech}
-                  {i < stack.length - 1 && (
-                    <span aria-hidden="true" className="ml-2.5 text-accent">
-                      /
-                    </span>
-                  )}
-                </li>
-              ))}
-            </ul>
           </section>
         ))}
       </div>
