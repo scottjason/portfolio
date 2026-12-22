@@ -153,9 +153,9 @@ export const jobs: Job[] = [
         title: "Full-Stack Software Engineer",
         dates: "October 2015 to July 2016",
         details: [
-          "Built the iPad app (iOS web view) used by retail associates at Polo Ralph Lauren (NYC & Dallas). The iPad app was built with Node and Angular (v1) and was used by the retail associates to be aware of requests originating from the mirrors in the dressing rooms: requests made by customers trying on clothes in the fitting room.",
-          "Built the mirror event log import using AWS Redshift, AWS Lambda, AWS Firehose and Node.js. This mirror t-log data was collected, stored and then used to serve a real-time analytics dashboard built with Angular and Highcharts.",
-          "Built and maintained Oak’s website and wrote Oak’s Frontend tests for interview candidates.",
+          "Built the iPad app that store associates used at Polo Ralph Lauren in NYC and Dallas. Customers made requests from smart mirrors in the fitting rooms, and associates saw and answered them on the iPad.",
+          "Built the import for the mirrors’ event logs with Node, AWS Lambda, Firehose and Redshift, and the real-time analytics dashboard that ran on that data.",
+          "Built and maintained Oak’s website, and wrote the frontend tests for interview candidates.",
         ],
         stack: ["React", "Redux", "Angular", "Node", "Express", "Electron", "Mongo", "Redis", "AWS"],
       },
