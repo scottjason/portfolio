@@ -23,7 +23,9 @@ export const jobs: Job[] = [
       {
         title: "Senior Staff Software Engineer",
         dates: "April 2025 to Present",
-        details: [],
+        details: [
+          "I lead large projects across the company. I work AI native, with Claude and Codex, and build the harness and loops around them.",
+        ],
         stack: [
           "Harness Engineering",
           "Claude",
@@ -167,12 +169,12 @@ export const jobs: Job[] = [
     url: "https://www.stanza.co",
     roles: [
       {
-        title: "Full-Stack Engineer, Frontend Focus",
+        title: "Full-Stack Software Engineer",
         dates: "March 2015 to October 2015",
         details: [
-          "Responsible for a significant portion of Stanza’s frontend, built primarily with Angular.",
-          "Built Stanza’s analytics dashboard and data visualizations with Highcharts along with an automated calendar-based mailer to enable clients to send custom, recurring email templates with their upcoming events.",
-          "Built internal tools for the business development team to help streamline the sales process as well as the referral program at the time of Stanza’s Button 2.0 launch. Helped contribute to the documentation of and overall frontend architecture of Stanza’s codebase.",
+          "Built a large part of Stanza’s frontend, mostly in Angular, including the analytics dashboard and its data visualizations.",
+          "Built the Timeline Mailer, which let clients send custom, recurring emails about their upcoming events.",
+          "Led the build of the referral program for the Button 2.0 launch, and built internal tools for the business development team.",
         ],
         stack: ["Angular", "Node", "Express", "Mongo", "Redis"],
       },
