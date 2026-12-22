@@ -1,6 +1,17 @@
+import { execSync } from "node:child_process";
 import type { NextConfig } from "next";
 
 const isDev = process.env.NODE_ENV === "development";
+
+// Vercel provides the SHA it is building. Local builds ask git.
+function getCommitSha() {
+  if (process.env.VERCEL_GIT_COMMIT_SHA) return process.env.VERCEL_GIT_COMMIT_SHA;
+  try {
+    return execSync("git rev-parse HEAD", { encoding: "utf8" }).trim();
+  } catch {
+    return "unknown";
+  }
+}
 
 // Next.js inlines hydration scripts in static pages, so `script-src` needs 'unsafe-inline'.
 // The alternative, per-request nonces, would force every page to render dynamically.
@@ -63,6 +74,9 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  env: {
+    COMMIT_SHA: getCommitSha(),
+  },
   experimental: {
     agentFeedback: true,
   },
