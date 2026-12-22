@@ -83,6 +83,10 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   poweredByHeader: false,
+  // The address people guess for the resume. Temporary, so the file can move later.
+  redirects: async () => [
+    { source: "/resume", destination: "/scott-jason-resume.pdf", permanent: false },
+  ],
   headers: async () => [
     { source: "/:path*", headers: securityHeaders },
     // Link previews are shown on other sites, so this image may load from anywhere.

@@ -4,6 +4,7 @@ import { TextLink } from "@/components/text-link";
 
 export const metadata: Metadata = {
   title: "About",
+  alternates: { canonical: "/about" },
   description:
     "Scott Jason is a design-oriented, AI native senior staff software engineer with a creative background rooted in music, software and aesthetics.",
 };

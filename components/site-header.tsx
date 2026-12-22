@@ -6,7 +6,7 @@ import { NavLink } from "./nav-link";
 
 export function SiteHeader() {
   return (
-    <header className="relative z-10 animate-fade bg-black/60">
+    <header className="relative z-10 animate-fade bg-black/60 print:hidden">
       <div className="flex items-center justify-between border-b border-line px-5 py-4 md:hidden">
         <Link href="/" className="uppercase leading-none">
           <span className="block text-xl tracking-[0.3em] text-accent">scott jason</span>
@@ -40,7 +40,7 @@ export function SiteHeader() {
                   <li>
                     <NavLink
                       href={href}
-                      className="transition-colors hover:text-accent aria-[current=page]:text-accent"
+                      className="relative transition-colors after:absolute after:-inset-x-1.5 after:-inset-y-3 hover:text-accent aria-[current=page]:text-accent"
                     >
                       {label}
                     </NavLink>
@@ -56,7 +56,7 @@ export function SiteHeader() {
                 <NavLink
                   href={href}
                   aria-label={label}
-                  className="block text-white/80 transition-colors hover:text-accent"
+                  className="relative block text-white/80 transition-colors after:absolute after:-inset-2 hover:text-accent"
                 >
                   <svg viewBox="0 0 24 24" aria-hidden="true" className="size-4 fill-current">
                     <path d={icon} />

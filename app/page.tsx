@@ -1,11 +1,32 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import hero from "@/public/hero.jpg";
-import { resumeUrl } from "./site";
+import { resumeUrl, siteUrl, socialLinks } from "./site";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
+
+// Structured data: tells search engines who the site is about.
+const person = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Scott Jason",
+  url: siteUrl,
+  jobTitle: "Senior Staff Software Engineer",
+  worksFor: { "@type": "Organization", name: "Gap Inc." },
+  alumniOf: { "@type": "CollegeOrUniversity", name: "University of California, Santa Barbara" },
+  sameAs: socialLinks.map(({ href }) => href).filter((href) => href.startsWith("https://")),
+};
 
 export default function Home() {
   return (
     <main className="flex flex-1 flex-col items-center justify-center px-6 py-16 text-center md:pb-28">
-      <div className="fixed inset-0 -z-10 overflow-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(person).replace(/</g, "\\u003c") }}
+      />
+      <div className="fixed inset-0 -z-10 overflow-hidden print:hidden">
         <Image
           src={hero}
           alt=""

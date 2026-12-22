@@ -12,7 +12,7 @@ export function PageShell({ title, children }: { title: string; children: ReactN
         <Link
           href="/"
           aria-label="Close and go back home"
-          className="-mr-3 p-3 text-accent transition-colors hover:text-white"
+          className="-mr-3 p-3 text-accent transition-colors hover:text-white print:hidden"
         >
           <svg viewBox="0 0 16 16" aria-hidden="true" className="size-4 stroke-current">
             <path d="M1 1l14 14M15 1L1 15" fill="none" strokeWidth="1.25" />

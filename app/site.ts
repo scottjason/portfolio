@@ -1,3 +1,5 @@
+export const siteUrl = "https://scottleejason.com";
+
 export const resumeUrl = "/scott-jason-resume.pdf";
 
 export const emailUrl = `mailto:scottleejason@gmail.com?subject=${encodeURIComponent(

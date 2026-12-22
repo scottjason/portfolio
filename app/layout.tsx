@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Lato } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import "./globals.css";
+import { siteUrl } from "./site";
 
 const lato = Lato({
   variable: "--font-lato",
@@ -10,7 +11,7 @@ const lato = Lato({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://scottleejason.com"),
+  metadataBase: new URL(siteUrl),
   title: { default: "Scott Jason", template: "%s / Scott Jason" },
   description:
     "Scott Jason is an AI native senior staff software engineer working across product, harness engineering and loop engineering.",
@@ -24,8 +25,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${lato.variable} antialiased`}>
       <body className="flex min-h-svh flex-col">
+        <a
+          href="#content"
+          className="sr-only text-sm uppercase tracking-[0.2em] text-accent focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-20 focus:bg-black focus:px-4 focus:py-2"
+        >
+          skip to content
+        </a>
         <SiteHeader />
-        {children}
+        {/* The skip link's target. It wraps the page so there is only ever one of it. */}
+        <div id="content" className="flex flex-1 flex-col">
+          {children}
+        </div>
       </body>
     </html>
   );

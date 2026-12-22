@@ -20,15 +20,17 @@
   --animate-lift: lift 7s cubic-bezier(0.65, 0, 0.35, 1) infinite both;
   --animate-arrive: arrive 7s ease-out infinite;
 
+  /* Fades start just above zero: Chrome records no first paint for content that starts at 0,
+     so the pages that only fade in were never measured. */
   @keyframes fade {
     from {
-      opacity: 0;
+      opacity: 0.01;
     }
   }
 
   @keyframes rise {
     from {
-      opacity: 0;
+      opacity: 0.01;
       transform: translateY(14px);
     }
   }
@@ -123,5 +125,17 @@ body {
   ::after {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+/* Paper is white: plain dark text, no backgrounds and no motion. */
+@media print {
+  *,
+  ::before,
+  ::after {
+    animation: none !important;
+    background: none !important;
+    border-color: #999 !important;
+    color: #000 !important;
   }
 }

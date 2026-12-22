@@ -6,6 +6,7 @@ import { Roles } from "./roles";
 
 export const metadata: Metadata = {
   title: "Experience",
+  alternates: { canonical: "/experience" },
   description: "The professional experience of Scott Jason, from Stanza and Instacart to Gap Inc.",
 };
 
