@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import type { ReactNode } from "react";
+import { PageShell } from "@/components/page-shell";
+import { TextLink } from "@/components/text-link";
 
 export const metadata: Metadata = {
   title: "About",
@@ -8,39 +8,11 @@ export const metadata: Metadata = {
     "Scott Jason is a design-oriented, AI native product engineer with a creative background rooted in music, software and aesthetics.",
 };
 
-function TextLink({ href, children }: { href: string; children: ReactNode }) {
-  return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:decoration-accent"
-    >
-      {children}
-    </a>
-  );
-}
-
 const section = "animate-rise space-y-5 text-pretty md:space-y-6";
 
 export default function About() {
   return (
-    <main className="mx-auto w-full max-w-214 flex-1 px-5 pb-20 pt-8 leading-relaxed md:px-11 md:pb-28 md:pt-16 md:text-lg md:leading-relaxed">
-      <div className="flex animate-rise items-center justify-between border-b border-line pb-1">
-        <h1 className="text-lg tracking-[0.2em] text-accent md:text-2xl md:tracking-[0.25em]">
-          a few words about me
-        </h1>
-        <Link
-          href="/"
-          aria-label="Close and go back home"
-          className="-mr-3 p-3 text-accent transition-colors hover:text-white"
-        >
-          <svg viewBox="0 0 16 16" aria-hidden="true" className="size-4 stroke-current">
-            <path d="M1 1l14 14M15 1L1 15" fill="none" strokeWidth="1.25" />
-          </svg>
-        </Link>
-      </div>
-
+    <PageShell title="a few words about me">
       <section className={`${section} mt-8 md:mt-10 [animation-delay:120ms]`}>
         <p>
           I’m a design-oriented, AI native product engineer who builds the product and the harness
@@ -107,6 +79,6 @@ export default function About() {
           <TextLink href="https://angelsonthemoon.org">charitable</TextLink> causes.
         </p>
       </section>
-    </main>
+    </PageShell>
   );
 }
