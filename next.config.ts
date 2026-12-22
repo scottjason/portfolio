@@ -24,7 +24,6 @@ const contentSecurityPolicy = [
 const permissionsPolicy = [
   "accelerometer",
   "autoplay",
-  "browsing-topics",
   "camera",
   "display-capture",
   "encrypted-media",
