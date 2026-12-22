@@ -105,8 +105,8 @@ export const jobs: Job[] = [
         title: "Senior Software Engineer",
         dates: "November 2018 to February 2019",
         details: [
-          "Collaborated with some very talented designers to revamp from the ground up the UI / UX / JS architecture. The first project’s goal was to help give the brand a more polished presence to enable more user sign-ups.",
-          "The company has since seen a 650% jump in customer growth.",
+          "Worked with a small team of designers, engineers and product people to revamp the UI / UX / JS architecture from the ground up. The first project’s goal was to help give the brand a more polished presence to enable more user sign-ups.",
+          "It tested well, and customer growth went up 650%.",
         ],
         stack: ["Ruby on Rails", "Angular"],
       },
