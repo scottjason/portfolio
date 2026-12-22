@@ -15,7 +15,8 @@ export default function About() {
     <PageShell title="a few words about me">
       <section className={`${section} mt-8 md:mt-10 [animation-delay:120ms]`}>
         <p>
-          I’m a design-oriented, AI native Senior Staff Software Engineer at Gap Inc.
+          I’m a Senior Staff Software Engineer at Gap Inc., where I lead large projects across the
+          company.
         </p>
         <p className="text-balance text-2xl leading-snug text-mist md:text-[1.75rem] md:leading-snug">
           I have somewhat of an unusual background; a very creative background rooted in music,
@@ -66,17 +67,12 @@ export default function About() {
       <section className={`${section} [animation-delay:360ms]`}>
         <p>
           Fast-forward to today and I have more than a decade of professional experience, most of it
-          at Gap. I led the rebuild of one of Gap’s largest apps, which made it possible to migrate
-          the Loyalty and Rewards program. Later I led the rebuild of an 18-route app that cut load
-          times by about 70%.
+          at Gap. Before that I worked on search and replacements at Instacart, 1-1 video lessons at
+          Savvy, and the iPad app behind the smart mirrors in Polo Ralph Lauren’s fitting rooms.
         </p>
         <p>
-          Before Gap, I worked on search and replacements at Instacart, 1-1 video lessons at Savvy,
-          and the iPad app behind the intelligent mirrors in Polo Ralph Lauren’s fitting rooms.
-        </p>
-        <p>
-          These days I work AI native: harness engineering, loop engineering and design loops,
-          alongside the product itself.
+          These days I work AI native, with Claude and Codex, and I build the harness and loops
+          around them.
         </p>
         <p>
           As for music, I still release the occasional song and perform one or two shows a year for{" "}
