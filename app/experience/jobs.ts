@@ -54,7 +54,7 @@ export const jobs: Job[] = [
         title: "Staff Software Engineer, Technical Lead",
         dates: "June 2021 to March 2025",
         details: [
-          "Technical Lead of a team of ~20 Software Engineers working in squads on parallel efforts, including Gap’s authentication features and the critical buy path. I worked with Engineering, Architecture, Infosec, Product and Design to scope projects and break large epics into smaller tasks.",
+          "Technical lead for about 20 engineers working in squads, including on Gap’s authentication features and the critical buy path. I worked with Architecture, Infosec, Product and Design to scope projects and break large epics into smaller tasks.",
           "Spent six months on Gap’s Core team, helping architect a new foundation for future product teams to build on.",
           "After that, led the full rebuild of an 18-route, authentication-driven app with Next.js, React Server Components and Tailwind. Load time dropped by about 70% across routes, and layout shift by about 90%.",
           "Added logging across the REST and GraphQL layers in line with PCI 4.0, which also made problems quicker to spot. With guidance from a Principal Engineer, moved the domain’s Node server from Jenkins to GitHub Actions and from PCF to AKS, using NGINX for a canary rollout.",
@@ -110,7 +110,7 @@ export const jobs: Job[] = [
         title: "Senior Software Engineer",
         dates: "November 2018 to February 2019",
         details: [
-          "Worked with a small team of designers, engineers and product people to revamp the UI / UX / JS architecture from the ground up. The first project’s goal was to help give the brand a more polished presence to enable more user sign-ups.",
+          "Worked with a small team of designers, engineers and product people to rebuild the frontend from the ground up, with a more polished look and more sign-ups as the goal.",
           "It tested well, and customer growth went up 650%.",
         ],
         stack: ["Ruby on Rails", "Angular"],
