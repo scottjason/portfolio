@@ -2,11 +2,15 @@ import { Fragment } from "react";
 import type { Role } from "./jobs";
 
 function RoleEntry({ title, dates, details }: Role) {
+  const [start, end] = dates.split(" to ");
+
   return (
     <>
       <div className="flex flex-col gap-x-6 md:flex-row md:items-baseline md:justify-between">
         <h3 className="uppercase tracking-[0.1em] text-mist">{title}</h3>
-        <p className="shrink-0 text-sm tracking-wide text-white/75 md:text-base">{dates}</p>
+        <p className="shrink-0 text-sm tracking-wide text-white/75 md:text-base">
+          {start} to <span className={end === "Present" ? "text-accent" : undefined}>{end}</span>
+        </p>
       </div>
       <div className="mt-4 space-y-4 text-pretty md:mt-5 md:space-y-5">
         {details.map((detail) => (
